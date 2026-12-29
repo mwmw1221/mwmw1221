@@ -1,5 +1,5 @@
 {
- "key": "eba56222",
+ "key": "cd6e6001",
  "stars": 3,
  "contributions": 47,
  "repos": 7,
@@ -118,9 +118,13 @@
    {
     "c": 0,
     "day": 28,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 29,
     "today": true
    },
-   null,
    null,
    null,
    null,
